@@ -1,0 +1,1 @@
+../../gamepad/qtgamepadglobal.h

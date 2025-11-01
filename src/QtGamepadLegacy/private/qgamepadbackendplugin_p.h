@@ -1,0 +1,1 @@
+../../gamepad/qgamepadbackendplugin_p.h
